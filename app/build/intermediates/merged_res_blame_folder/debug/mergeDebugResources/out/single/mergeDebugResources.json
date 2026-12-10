@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.clinicregister.app-debug-36:/layout_item_patient.xml.flat",
+        "source": "com.example.clinicregister.app-main-38:/layout/item_patient.xml"
+    },
+    {
+        "merged": "com.example.clinicregister.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.clinicregister.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.6.0\\com.example.clinicregister.app-debug-36:\\layout_item_patient.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.6.0\\com.example.clinicregister.app-main-38:\\layout\\item_patient.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.6.0\\com.example.clinicregister.app-debug-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.6.0\\com.example.clinicregister.app-main-38:\\layout\\activity_main.xml"
+    }
+]

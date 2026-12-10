@@ -1,0 +1,39 @@
+com.example.clinicregister.app-core-runtime-2.2.0-0 C:\Users\USER\.gradle\caches\9.6.0\transforms\041469e78349b1bb7b3b280ae02b4554\transformed\core-runtime-2.2.0\res
+com.example.clinicregister.app-material-1.11.0-1 C:\Users\USER\.gradle\caches\9.6.0\transforms\0a8aaf843c68823102e71c8d7d2b63e3\transformed\material-1.11.0\res
+com.example.clinicregister.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-2 C:\Users\USER\.gradle\caches\9.6.0\transforms\196a737f61f1aa25c48dc2229df20190\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.clinicregister.app-lifecycle-livedata-core-2.6.1-3 C:\Users\USER\.gradle\caches\9.6.0\transforms\1dad17a15a2391d351677abc43148150\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.clinicregister.app-core-1.12.0-4 C:\Users\USER\.gradle\caches\9.6.0\transforms\320fa9f0a50b3152bed3557a2e3028f8\transformed\core-1.12.0\res
+com.example.clinicregister.app-jetified-viewpager2-1.1.0-beta02-5 C:\Users\USER\.gradle\caches\9.6.0\transforms\3864da655a08f51402b80a86183cdf35\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.example.clinicregister.app-jetified-emoji2-views-helper-1.2.0-6 C:\Users\USER\.gradle\caches\9.6.0\transforms\3e0389d3277fe014967cd9024c2d27cf\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.clinicregister.app-jetified-firebase-common-21.0.0-7 C:\Users\USER\.gradle\caches\9.6.0\transforms\4058cf80106b652021b0da6dc0868f0c\transformed\jetified-firebase-common-21.0.0\res
+com.example.clinicregister.app-jetified-activity-1.8.0-8 C:\Users\USER\.gradle\caches\9.6.0\transforms\4de8ed146b20d33a6450f3f343999c02\transformed\jetified-activity-1.8.0\res
+com.example.clinicregister.app-cardview-1.0.0-9 C:\Users\USER\.gradle\caches\9.6.0\transforms\5a727af8ff548aaead8f6c85a0812575\transformed\cardview-1.0.0\res
+com.example.clinicregister.app-jetified-lifecycle-process-2.6.1-10 C:\Users\USER\.gradle\caches\9.6.0\transforms\6231e4c4fce6980b636ef6a715cabb4e\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.clinicregister.app-jetified-play-services-basement-18.3.0-11 C:\Users\USER\.gradle\caches\9.6.0\transforms\69aaf6211a87e72a01bf9c6ab4da8461\transformed\jetified-play-services-basement-18.3.0\res
+com.example.clinicregister.app-jetified-savedstate-1.2.1-12 C:\Users\USER\.gradle\caches\9.6.0\transforms\6b33c2a45ab65cff9085cc3cb737d938\transformed\jetified-savedstate-1.2.1\res
+com.example.clinicregister.app-recyclerview-1.3.2-13 C:\Users\USER\.gradle\caches\9.6.0\transforms\6e5a809c53486a3bd927554a7d011dd7\transformed\recyclerview-1.3.2\res
+com.example.clinicregister.app-jetified-core-ktx-1.12.0-14 C:\Users\USER\.gradle\caches\9.6.0\transforms\754c3810fc65ea2f55fe5b5182842224\transformed\jetified-core-ktx-1.12.0\res
+com.example.clinicregister.app-jetified-profileinstaller-1.3.0-15 C:\Users\USER\.gradle\caches\9.6.0\transforms\810af2ee20cca2cafcb528763abb260e\transformed\jetified-profileinstaller-1.3.0\res
+com.example.clinicregister.app-coordinatorlayout-1.1.0-16 C:\Users\USER\.gradle\caches\9.6.0\transforms\8245154d3cddeb575733e9d37b60be5d\transformed\coordinatorlayout-1.1.0\res
+com.example.clinicregister.app-jetified-appcompat-resources-1.6.1-17 C:\Users\USER\.gradle\caches\9.6.0\transforms\8e749d7ec3418fb9841ef07dce9858bb\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.clinicregister.app-lifecycle-livedata-2.6.1-18 C:\Users\USER\.gradle\caches\9.6.0\transforms\8ffcbf33eee7952945c87ab4cab0debf\transformed\lifecycle-livedata-2.6.1\res
+com.example.clinicregister.app-jetified-customview-poolingcontainer-1.0.0-19 C:\Users\USER\.gradle\caches\9.6.0\transforms\b40e99e0e799e0718b97c69fd0422681\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.clinicregister.app-constraintlayout-2.1.4-20 C:\Users\USER\.gradle\caches\9.6.0\transforms\badf99a1c0edbe763cb7419b8e5e38dc\transformed\constraintlayout-2.1.4\res
+com.example.clinicregister.app-jetified-play-services-base-18.0.1-21 C:\Users\USER\.gradle\caches\9.6.0\transforms\cb98c4e4bf96e7c90e2929a109a3b7d4\transformed\jetified-play-services-base-18.0.1\res
+com.example.clinicregister.app-jetified-emoji2-1.2.0-22 C:\Users\USER\.gradle\caches\9.6.0\transforms\d9011cbe715438e523d6c42f1155fc2b\transformed\jetified-emoji2-1.2.0\res
+com.example.clinicregister.app-transition-1.2.0-23 C:\Users\USER\.gradle\caches\9.6.0\transforms\dd025647d0bfa76f6e435eef8d09e983\transformed\transition-1.2.0\res
+com.example.clinicregister.app-lifecycle-viewmodel-2.6.1-24 C:\Users\USER\.gradle\caches\9.6.0\transforms\deb7f3b6d271c77cfbaf8cf3e28dfe9b\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.clinicregister.app-appcompat-1.6.1-25 C:\Users\USER\.gradle\caches\9.6.0\transforms\e07f8b37d4f44c823ab030431270bb7e\transformed\appcompat-1.6.1\res
+com.example.clinicregister.app-drawerlayout-1.1.1-26 C:\Users\USER\.gradle\caches\9.6.0\transforms\ea9bc1bbd17c984c18a545f4f89b1c13\transformed\drawerlayout-1.1.1\res
+com.example.clinicregister.app-jetified-startup-runtime-1.1.1-27 C:\Users\USER\.gradle\caches\9.6.0\transforms\ead8284380014d07df9c9a03d726f395\transformed\jetified-startup-runtime-1.1.1\res
+com.example.clinicregister.app-lifecycle-runtime-2.6.1-28 C:\Users\USER\.gradle\caches\9.6.0\transforms\ef0d35bf4d360527c1a55710cc8415e2\transformed\lifecycle-runtime-2.6.1\res
+com.example.clinicregister.app-fragment-1.3.6-29 C:\Users\USER\.gradle\caches\9.6.0\transforms\f04347a886e596cc771509c056c77d68\transformed\fragment-1.3.6\res
+com.example.clinicregister.app-jetified-annotation-experimental-1.3.0-30 C:\Users\USER\.gradle\caches\9.6.0\transforms\f21344e0e56ec324e8d369bd65c7f463\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.clinicregister.app-pngs-31 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\generated\res\pngs\debug
+com.example.clinicregister.app-res-32 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\generated\res\processDebugGoogleServices
+com.example.clinicregister.app-resValues-33 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\generated\res\resValues\debug
+com.example.clinicregister.app-packageDebugResources-34 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.clinicregister.app-packageDebugResources-35 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.clinicregister.app-debug-36 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.clinicregister.app-debug-37 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\src\debug\res
+com.example.clinicregister.app-main-38 C:\Users\USER\Desktop\Bsc. Computer Science\Year 3\3.2\Mobile Application\LABS\clinic-register-source\clinic-register\app\src\main\res

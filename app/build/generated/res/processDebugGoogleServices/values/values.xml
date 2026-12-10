@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">900693596283</string>
+    <string name="google_api_key" translatable="false">AIzaSyATQlEy2g6Oljr0nQw1Iqf3hLdfC26zCVY</string>
+    <string name="google_app_id" translatable="false">1:900693596283:android:cc83976995d1bfa4e6aade</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyATQlEy2g6Oljr0nQw1Iqf3hLdfC26zCVY</string>
+    <string name="google_storage_bucket" translatable="false">clinicregister-b1be8.firebasestorage.app</string>
+    <string name="project_id" translatable="false">clinicregister-b1be8</string>
+</resources>
